@@ -1,0 +1,1416 @@
+{
+  "schemaVersion": 1,
+  "alpineVersion": "v3.25",
+  "architecture": "aarch64",
+  "baseUrl": "https://dl-cdn.alpinelinux.org/alpine",
+  "repositories": {
+    "main": {
+      "indexSha256": "02f8296494f64deb7c8db5ff405caf21ed00caaffd368bf3dd4ac88749b1bd0a"
+    },
+    "community": {
+      "indexSha256": "bf6cbf3cd6e1412c1a945af81be7fbf668ef7f7da65b956b64579578fd40e6ee"
+    }
+  },
+  "preinstalledPackages": ["musl"],
+  "roots": [
+    "adwaita-icon-theme=51.0-r0",
+    "font-noto=2026.12.01-r0",
+    "font-noto-emoji=2.051-r0",
+    "gimp=3.2.4-r2"
+  ],
+  "packages": [
+    {
+      "name": "acl-libs",
+      "version": "2.3.2-r1",
+      "repository": "main",
+      "indexChecksum": "Q1ZkAKTsqAwAj85wKC/8whQKlz3bU=",
+      "sha256": "24a7d00321180f542e686229d9ffcff723e275493bae0774a8ec65d37f69e179"
+    },
+    {
+      "name": "adwaita-icon-theme",
+      "version": "51.0-r0",
+      "repository": "community",
+      "indexChecksum": "Q19mBlFejETYsHfu6Dv20l30VfGeE=",
+      "sha256": "dec5dfbcc883c6fc71b9f58c58f9ab09440a149ce9e6b3fef49237006de02565"
+    },
+    {
+      "name": "aom-libs",
+      "version": "3.15.3-r0",
+      "repository": "main",
+      "indexChecksum": "Q1Up3cCwmvJ1jPC2xCTVmhjELecKY=",
+      "sha256": "545a2296c22a4a6fa85ade1a3196cf2a3196f8337db08acbbad77f9b12a47131"
+    },
+    {
+      "name": "appstream",
+      "version": "1.2.3-r0",
+      "repository": "community",
+      "indexChecksum": "Q1F1nnl7sM6+avb+s7J+XvwQVKAfc=",
+      "sha256": "c4dc1f39907587e47cf79fc3e41376b10d2279da4e237220eb3cacdfc928adb2"
+    },
+    {
+      "name": "appstream-compose",
+      "version": "1.2.3-r0",
+      "repository": "community",
+      "indexChecksum": "Q12Q47reZGYupPyu2Zu9xZYvg7VCU=",
+      "sha256": "4ad549a3c087ce66f77bb924a566b87930251a87b122c8b1c5e754d787f17483"
+    },
+    {
+      "name": "at-spi2-core-libs",
+      "version": "2.62.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1tayRbd66eoTl65qhvSKbRlNZmaI=",
+      "sha256": "5e83a815567b1d0cb24e9d5a045dd2d759e53676cc2758276ec9b6035c5c1467"
+    },
+    {
+      "name": "avahi-libs",
+      "version": "0.9_rc5-r1",
+      "repository": "main",
+      "indexChecksum": "Q1RUqG6cRj952VxW9pW0AdpYRORwk=",
+      "sha256": "24b284007a6bd44afc59e2eeca2af084c6d2c314970f325946195991a3f59a81"
+    },
+    {
+      "name": "babl",
+      "version": "0.1.126-r0",
+      "repository": "community",
+      "indexChecksum": "Q12cJV8HfJZPSeVY0RsLBtaRdCiDU=",
+      "sha256": "1a51c83509a3308ab7c0964e749d323273bbb3aeadf03d5afee70eec849520d8"
+    },
+    {
+      "name": "blake3-libs",
+      "version": "1.8.8-r0",
+      "repository": "community",
+      "indexChecksum": "Q1PMP81eShWDFYjOs4+ifHxxd9sfM=",
+      "sha256": "c49cc90e30e3ac65c733ceac47fe107a3e0bb793b816c3f1e63ddc1c165d45e4"
+    },
+    {
+      "name": "brotli-libs",
+      "version": "1.2.1-r0",
+      "repository": "main",
+      "indexChecksum": "Q18qaoJBfksjHPewwE3DSDToXEimM=",
+      "sha256": "9f485a46db3e67d0a624f0c5962af08766726cab2c88df7faa0efdfd2f619ac3"
+    },
+    {
+      "name": "bubblewrap",
+      "version": "0.13.1-r1",
+      "repository": "main",
+      "indexChecksum": "Q1fcybl3LOaxmHBNgxmT6wuFBdTCI=",
+      "sha256": "c649af771fb3258b24c74a99b7e8e75be102e3f84c0b608ad2da66fda7e34229"
+    },
+    {
+      "name": "busybox",
+      "version": "1.38.0-r13",
+      "repository": "main",
+      "indexChecksum": "Q1XcFTQwHXPB8ekym6IqIcFwABqsQ=",
+      "sha256": "ddae26ba793cbfcea0a9617e116537aa0d79c297b87cf3a9bdf4c56a89e2ff8e"
+    },
+    {
+      "name": "busybox-binsh",
+      "version": "1.38.0-r13",
+      "repository": "main",
+      "indexChecksum": "Q1CCSehqmcc1dLMbRAUtJixzY1SV0=",
+      "sha256": "834184c1dce3e3d47b2b3e3ef7fd81159be0da50f5c97ce4e0991bfe000d4e3a"
+    },
+    {
+      "name": "c-ares",
+      "version": "1.34.9-r0",
+      "repository": "main",
+      "indexChecksum": "Q1YW87AziVwHc/2+cf/r+gcTAH+/I=",
+      "sha256": "078f3ce0ca803a75446be9bdd00330dc53bb9aba9153d70dfc58858600920103"
+    },
+    {
+      "name": "ca-certificates-bundle",
+      "version": "20261020-r0",
+      "repository": "main",
+      "indexChecksum": "Q1p/78xCaxIu0cvRqAoLSRsJP/x7M=",
+      "sha256": "36f6ee5d66d05b931ae7981d6b3d628b214211d031938f62c3eaabc31391c04d"
+    },
+    {
+      "name": "cairo",
+      "version": "1.18.4-r1",
+      "repository": "main",
+      "indexChecksum": "Q1W4pYvc0h/cNWk7i2SDzhMABuVtI=",
+      "sha256": "6989b7bc6bf6039fc37af5315cb88c3d7dc7378e8270653650aefa8de9f36570"
+    },
+    {
+      "name": "cairo-gobject",
+      "version": "1.18.4-r1",
+      "repository": "main",
+      "indexChecksum": "Q1OJUlBHJFSaylZZ7eEHM8Nl0akVE=",
+      "sha256": "54b9bc582638826826b0c5136df5a137b033233805d6b793b8a94ecf403db739"
+    },
+    {
+      "name": "cfitsio",
+      "version": "4.7.0-r0",
+      "repository": "community",
+      "indexChecksum": "Q1SvsoJ3QuB1RUVsOfhrvPyZuGI8g=",
+      "sha256": "80cec43aebb5ef44e8fa1769c25a46239f4578ce19416ead9112342d379459f9"
+    },
+    {
+      "name": "cgif",
+      "version": "0.5.4-r1",
+      "repository": "community",
+      "indexChecksum": "Q1g+DJf5JieB95+mOus02ljar/L0o=",
+      "sha256": "0ca375b86a6b201a8c167fb548b886907570d9e6b211b0a739c42b916fe94f36"
+    },
+    {
+      "name": "cjson",
+      "version": "1.7.19-r1",
+      "repository": "main",
+      "indexChecksum": "Q1uxlbYUG7HCsunLazZuYjD0uS/V8=",
+      "sha256": "5dea210f6f8f2339367e0a218fcc02db9921dd4b55efc2b744bf10f5bf391141"
+    },
+    {
+      "name": "cups-libs",
+      "version": "2.4.21-r0",
+      "repository": "main",
+      "indexChecksum": "Q13lvkO3OFZT44I9bmY2+nx+VmL5k=",
+      "sha256": "b1ffcd0296f214e398fad88ba964a351c5e2db6988af920b6e041362a947fd99"
+    },
+    {
+      "name": "dbus-libs",
+      "version": "1.16.6-r0",
+      "repository": "main",
+      "indexChecksum": "Q1G91OIKCbYejVogxYi5TpIvy+REE=",
+      "sha256": "5bbf09fc955a2f0af7daa29ea1c84b10d936cf55a948c40ee6091e1d4c2bba62"
+    },
+    {
+      "name": "eudev-libs",
+      "version": "3.2.15-r0",
+      "repository": "main",
+      "indexChecksum": "Q1B+7W0FnyFfiOMPo6ETY+qW3AV8w=",
+      "sha256": "1dd68ce7699df3b60fe65f756ddef50433ae17da88dcd41c793b4836439d1218"
+    },
+    {
+      "name": "exiv2-libs",
+      "version": "0.28.9-r0",
+      "repository": "community",
+      "indexChecksum": "Q1XROiEs/vS11vDhqfhn3YLEU7z7Q=",
+      "sha256": "0a898b31a02f80c9f0bf980a5c2c67f496bc1b86ace82c18faa6f5dd463761f3"
+    },
+    {
+      "name": "ffmpeg-libavcodec",
+      "version": "9.1-r0",
+      "repository": "community",
+      "indexChecksum": "Q10hDzojdHPFZedQS+RZFwGZXtims=",
+      "sha256": "7c8d0abb1334fc1da57d7108bb73463973bfea0fb99aaa4d038d49674c8ed66a"
+    },
+    {
+      "name": "ffmpeg-libavformat",
+      "version": "9.1-r0",
+      "repository": "community",
+      "indexChecksum": "Q1wcTcdYTMFM02nrIFkhNwMxTqT/A=",
+      "sha256": "1424b003aa6ba5d1332716c267333893355fdb55b2ea3f5442daac071956ac9a"
+    },
+    {
+      "name": "ffmpeg-libavutil",
+      "version": "9.1-r0",
+      "repository": "community",
+      "indexChecksum": "Q1TkB4NJXVPDn6LQaQeTCbbPT+G50=",
+      "sha256": "c645cee9573acd7ec3bb70648905e7e819c023803f5623c35f9b4e728ca66316"
+    },
+    {
+      "name": "ffmpeg-libswresample",
+      "version": "9.1-r0",
+      "repository": "community",
+      "indexChecksum": "Q1SJMDh1Yed0ohoiBfg9k6ZXm8qfs=",
+      "sha256": "a2acb52185e3da3edaa6e39031e70ee1f23d654d2e062721ad60ea13339ece0a"
+    },
+    {
+      "name": "ffmpeg-libswscale",
+      "version": "9.1-r0",
+      "repository": "community",
+      "indexChecksum": "Q10Yj9mrbejGAfcJvo2+wkq1sVRww=",
+      "sha256": "b4c45acdaeafb6e20c9ed801dfde10b2f041811afac778bcc03508c365cede76"
+    },
+    {
+      "name": "fftw-double-libs",
+      "version": "3.3.11-r0",
+      "repository": "main",
+      "indexChecksum": "Q12Cj6B3NHMYykBVvJpu2/IgALhWY=",
+      "sha256": "2291cd9f904d3cb055497b673558c3db6a3820cd9e3e9baea5888892e45a3533"
+    },
+    {
+      "name": "file",
+      "version": "5.48-r0",
+      "repository": "main",
+      "indexChecksum": "Q1YtZx9hDMLguLlsqXYoEGR/CDakc=",
+      "sha256": "799e8ec1e94511aa9ba31fe56107e25b2f08598c84c59c0d716b4bf79171380f"
+    },
+    {
+      "name": "font-noto",
+      "version": "2026.12.01-r0",
+      "repository": "community",
+      "indexChecksum": "Q1K2akyJatEEl9N5w132Ui2XV3vhU=",
+      "sha256": "dfab9c062d21d1e149056c7164bafc77e4fa79745f56459779ae163570d55b34"
+    },
+    {
+      "name": "font-noto-common",
+      "version": "2026.12.01-r0",
+      "repository": "community",
+      "indexChecksum": "Q1GYr7aeJRx8buH0YyIiN+MWSK38o=",
+      "sha256": "ce4027b6678f857769db2a8581660ce09ab6e5f6a043d070679b6e17698cd235"
+    },
+    {
+      "name": "font-noto-emoji",
+      "version": "2.051-r0",
+      "repository": "community",
+      "indexChecksum": "Q1D4NqtG5t8PCPVVsEhbIxDsZiDbY=",
+      "sha256": "691654bbc36269b10912b16787022cbf0dcef7c0fbb78133417e6c0b5ff71c06"
+    },
+    {
+      "name": "font-noto-math",
+      "version": "2026.12.01-r0",
+      "repository": "community",
+      "indexChecksum": "Q1EwFt+yZAntzd8Ld26gIBLTcxkM4=",
+      "sha256": "6df38867565e42ae9de225040fa24c13d947a3683731fb7fd03ce78dc0e629a3"
+    },
+    {
+      "name": "font-noto-symbols",
+      "version": "2026.12.01-r0",
+      "repository": "community",
+      "indexChecksum": "Q1aiG5cNax6Ra/wbEjys1VicseyVQ=",
+      "sha256": "2084f0dc8974cf58e2ba47a2058335706e425b18295e677b65e21cd878cf6d80"
+    },
+    {
+      "name": "fontconfig",
+      "version": "2.18.4-r0",
+      "repository": "main",
+      "indexChecksum": "Q1Uj4HGMzwR2IJ01AqkiVXQkDheQ0=",
+      "sha256": "750b7fb8beef0638a493ee9012dcfabea1e972a8de8cf3d655e702989360426f"
+    },
+    {
+      "name": "freetype",
+      "version": "2.14.3-r0",
+      "repository": "main",
+      "indexChecksum": "Q1wrShSCGqfNfbX+gHrol6T0t/cgY=",
+      "sha256": "8a892d16b9d8bc9baff0638fb5164c016049cc53b5db512cd313106eb6464fe1"
+    },
+    {
+      "name": "fribidi",
+      "version": "1.0.18-r1",
+      "repository": "main",
+      "indexChecksum": "Q1ckTvFMu9daf1mCjn570aCO5D29k=",
+      "sha256": "bbbb04a79c21b78dffa62bf4dfa2a090a815e9ecf154e65bc2c93a21c75f2502"
+    },
+    {
+      "name": "gdk-pixbuf",
+      "version": "2.44.8-r0",
+      "repository": "community",
+      "indexChecksum": "Q1AyjhZpr4LhXPbr15836l1+leHYo=",
+      "sha256": "fa95af5d1719c2ccfaf5021922318da2acc5e044794a0afa47f24ae1f5b97935"
+    },
+    {
+      "name": "gegl",
+      "version": "0.4.70-r1",
+      "repository": "community",
+      "indexChecksum": "Q1JbgV1HleicsF7t9UoFb7R5t50Ok=",
+      "sha256": "ef6aa5e0230c3a1722155b147b93902e0c23f2d71617782c83001d75ba5bf242"
+    },
+    {
+      "name": "gexiv2",
+      "version": "0.14.6-r1",
+      "repository": "community",
+      "indexChecksum": "Q1NDeR2P2k8hI2meoc+s9yImsdvzw=",
+      "sha256": "0b347b56b5c3160ee064c070a6d7e327e1c3e195debb11eba2c4325c09b24dab"
+    },
+    {
+      "name": "gimp",
+      "version": "3.2.4-r2",
+      "repository": "community",
+      "indexChecksum": "Q12o/zifmvYKKuB+zHUAsI04Cm7BY=",
+      "sha256": "9f5410f2a84bea575d5c7b660854d76dc385ea47ebbcc49b010fa74f5817d772"
+    },
+    {
+      "name": "glib",
+      "version": "2.90.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1bNoJQdOuaUgaVfykUYg1B+huMy0=",
+      "sha256": "d3ec88221047146884832095b62cce14815842b9b3ceb302626a182b6a2ac2e3"
+    },
+    {
+      "name": "glycin-svg",
+      "version": "2.2.6-r0",
+      "repository": "community",
+      "indexChecksum": "Q1JAms7mvDOF5yZM0es4jnAROAY+o=",
+      "sha256": "171422af6a81a7e9ec8deb88657fb563810b53f5a900cb42a55f8f25ac974f04"
+    },
+    {
+      "name": "gmp",
+      "version": "6.3.0-r4",
+      "repository": "main",
+      "indexChecksum": "Q103KIrg8b616i1sShYMjgVpzzgKQ=",
+      "sha256": "f194e0b1b9626876f82190eb6157a20eb8680cb1a97b8943b10e8010dbe51a2b"
+    },
+    {
+      "name": "gnutls",
+      "version": "3.8.14-r0",
+      "repository": "main",
+      "indexChecksum": "Q1YE0499W5VoRgPrGZ/+3nJf+YmbA=",
+      "sha256": "8873e587ea28efcba3da97eff835eb0a2f2d2144e833571909ee6ae581069acb"
+    },
+    {
+      "name": "gobject-introspection",
+      "version": "1.86.0-r2",
+      "repository": "main",
+      "indexChecksum": "Q1oAnMajPEyhPfBf8VbhdCW4bI5Qk=",
+      "sha256": "c0409ccb80fbe3fecf80d25994e3ecde189572f16a2295aff3aa7c21c5bf8ab1"
+    },
+    {
+      "name": "graphite2",
+      "version": "1.3.15-r0",
+      "repository": "main",
+      "indexChecksum": "Q1PB5L4tWI7ifnsUQHRJR1Jh2bFkA=",
+      "sha256": "ca0b1e5c7876fc943c8f8e3a53d73ee0bcb8e8a06603a7a7c20c9e464032b1c6"
+    },
+    {
+      "name": "gtk+3.0",
+      "version": "3.24.52-r0",
+      "repository": "community",
+      "indexChecksum": "Q1hTuPQ64h7cvtbZQnTS/eHVSNpco=",
+      "sha256": "4f42129004838ecc8ab1c0998719c4b9531636101715a281e616cb0d459d3a25"
+    },
+    {
+      "name": "harfbuzz",
+      "version": "15.1.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1MXP6/p0BNQe5IkwItzPhJ+SaKSo=",
+      "sha256": "2df213f2c8702a3d8ab67a63cb90a15222bb338084af6d431b25dff47a2cd3be"
+    },
+    {
+      "name": "hwdata-pci",
+      "version": "0.413-r0",
+      "repository": "main",
+      "indexChecksum": "Q1ELw8KmFBpLcmarzEmrh6UTelJf4=",
+      "sha256": "1c98f088b83cdfb25b18bd4d2349d1ff1a985d3463ce5c34ee5cc29d4572c058"
+    },
+    {
+      "name": "hwloc",
+      "version": "2.15.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1vLLTQ4XiEe1YKya/MpV9n4I70lQ=",
+      "sha256": "812b7e72a6b2085a6671032658d986a6c15e4fe13b1a24f754cd1ae059d21386"
+    },
+    {
+      "name": "imath",
+      "version": "3.2.2-r1",
+      "repository": "community",
+      "indexChecksum": "Q1My/Grq66TgGtPfBgUDX8lME8u44=",
+      "sha256": "f48ca2b4fb999b163f4cdd2bb2e959efae2408175cbc128d1d97e6402d2ea72c"
+    },
+    {
+      "name": "inih",
+      "version": "62-r0",
+      "repository": "main",
+      "indexChecksum": "Q1+gprrPdxkNhp9ZFoWvgtLA0W2h8=",
+      "sha256": "6d3e3c20d068c2c64f1be4e58c4f68aa7fe4ad10b509bbefa50a9f2ac4d35549"
+    },
+    {
+      "name": "inih-inireader",
+      "version": "62-r0",
+      "repository": "main",
+      "indexChecksum": "Q1+LvcMq0rLVDgD3j6RE7oxDwRLWM=",
+      "sha256": "1c277bf12b5f8dd9a5f09f0c52db5e7d76cf4e88793cc529ab2b0e8f446b6445"
+    },
+    {
+      "name": "json-c",
+      "version": "0.19-r1",
+      "repository": "main",
+      "indexChecksum": "Q1ke0jRg2eqCxlWMPpmVg83lpd1XE=",
+      "sha256": "656d8b22248a1fb87da98710d559dc927892a00088e9e9b46341045ea3767ec0"
+    },
+    {
+      "name": "json-glib",
+      "version": "1.10.8-r0",
+      "repository": "community",
+      "indexChecksum": "Q1VHFT3bGTPkk8Cy/xWb7g8eahE5c=",
+      "sha256": "498cd22e6c2acb911d9942f59ad75de0e5cd311753f32260026d8f6396382dad"
+    },
+    {
+      "name": "lame-libs",
+      "version": "3.100-r5",
+      "repository": "main",
+      "indexChecksum": "Q1A/pG5riBj0ZMD/MVSU9Jzlj8tP4=",
+      "sha256": "c882a4420fbfc7f90d6153517182542645b81b0dace20f21651b76a77b07943c"
+    },
+    {
+      "name": "lcms2",
+      "version": "2.19.1-r0",
+      "repository": "main",
+      "indexChecksum": "Q1SMzXFPOn5vI+34XBqWGeCibxVDU=",
+      "sha256": "c012e62b1ac80ff90a4443440f07526c40bbc2d56530cc639e71153ab4d15edb"
+    },
+    {
+      "name": "libarchive",
+      "version": "3.8.11-r1",
+      "repository": "main",
+      "indexChecksum": "Q1fkW4znoeL0NtlLyTqNkHP/8otC4=",
+      "sha256": "dc2c3b691e1b4e1c9adfd4832cfa3a1c848f5e334aab4b63de08aa2bb55f0740"
+    },
+    {
+      "name": "libatk-1.0",
+      "version": "2.62.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1E3aa3RaL/mhYQ7K7w0WDqWnPFkI=",
+      "sha256": "d5bd115c1fecd5c98ce0367eefe618666ee13225bb9d5d2bcae59aa13624d480"
+    },
+    {
+      "name": "libatk-bridge-2.0",
+      "version": "2.62.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1S4k62+sX3rfYoe7RzpR1mivl24A=",
+      "sha256": "442c1df79aa613d09f9f303911e26d701379e67816848a0c2075459983ceda63"
+    },
+    {
+      "name": "libblkid",
+      "version": "2.42.4-r3",
+      "repository": "main",
+      "indexChecksum": "Q1noqeXo+ZV/lMxH0KI0Ga0m0GyEI=",
+      "sha256": "6533b671a5eaa5c2ff6403c3ebaf4ee58edfda3ac2dff2273aa201103b89be14"
+    },
+    {
+      "name": "libbluray",
+      "version": "1.5.0-r0",
+      "repository": "community",
+      "indexChecksum": "Q1BhHjBpmIFpvBblvMnZZ+1m3wo74=",
+      "sha256": "a166ae648ec9d9d944fcb3c1c32088faed886745e342ddc385502495b0cce617"
+    },
+    {
+      "name": "libbsd",
+      "version": "0.12.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1L9seks5vgeGtth0zPbNLGFUhvzQ=",
+      "sha256": "d1f7b7eaad2154739096fc0d2978090aacc6cf1ef393c4672a9e9e824d4a7e35"
+    },
+    {
+      "name": "libbz2",
+      "version": "1.0.8-r6",
+      "repository": "main",
+      "indexChecksum": "Q14p2p7lLtDiIE0Teq2+XGbjgjpFA=",
+      "sha256": "2a1e8266e98a2007c8b58a70c09226029d86bfcfea9ab075435626a38160d7cb"
+    },
+    {
+      "name": "libcap2",
+      "version": "2.78-r1",
+      "repository": "main",
+      "indexChecksum": "Q1dx/P6dDCczOJWEAklCBc76aW/pg=",
+      "sha256": "341fad50d0bf53b22e178590bf56b8c71f5c3500f90968351b34fb6a8a10a0d4"
+    },
+    {
+      "name": "libcrypto3",
+      "version": "3.5.10-r0",
+      "repository": "main",
+      "indexChecksum": "Q1dA/RzO3alHdWYsdbCcscbDvXwtM=",
+      "sha256": "9f0041b9f4cebf0399316e305523bf36cc68db124c4ccfec9de989c7bf39b4ae"
+    },
+    {
+      "name": "libcurl",
+      "version": "8.24.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q12SO271p8zSz0BtXCcQ7zweKNofk=",
+      "sha256": "734c16c44e72b6ef69508211f62d60aa5888ddf8fbc492d71d4790a7ccfb4ccc"
+    },
+    {
+      "name": "libdav1d",
+      "version": "1.5.5-r0",
+      "repository": "main",
+      "indexChecksum": "Q1m/uFpGaOu7ifj+usohwqQaCd9sk=",
+      "sha256": "1ef886bcd27720d82c7d9bc1e70389ee5934dd37c0c353f12b4503734b499d13"
+    },
+    {
+      "name": "libde265",
+      "version": "1.1.3-r0",
+      "repository": "main",
+      "indexChecksum": "Q1wBrJuz1Bn/oHYzwL1D5LVnPlh4Q=",
+      "sha256": "1b4b26f33ad859ab06cd68dda527c01fc8bd17cd8b2e5de65edbe2ecd38ed409"
+    },
+    {
+      "name": "libdeflate",
+      "version": "1.26-r0",
+      "repository": "community",
+      "indexChecksum": "Q17ZAuYofN79Z4iRKF88eYSFd84IE=",
+      "sha256": "24a6e2b97013ddf159818738bd7cc83c227cdefb617850d33dd45f4ce1e43903"
+    },
+    {
+      "name": "libdrm",
+      "version": "2.4.134-r0",
+      "repository": "main",
+      "indexChecksum": "Q1IFASJwa0jFXJ2I74ZHSWIXRioCQ=",
+      "sha256": "5cfa74d5b42d638af91242bb1197fcd0552aa8e82e386fe489456dae339cf24f"
+    },
+    {
+      "name": "libdvdcss",
+      "version": "1.4.3-r0",
+      "repository": "community",
+      "indexChecksum": "Q1VpzwEpqpYwjkHJqhSAoESdKcwrM=",
+      "sha256": "b5fdb636216ed4e7a090e4d789c6c96d0a88945e030a806623496d18a25ce76a"
+    },
+    {
+      "name": "libdvdnav",
+      "version": "6.1.1-r1",
+      "repository": "community",
+      "indexChecksum": "Q1/mKV8ECrdWz/7xSZDv00xyvxMts=",
+      "sha256": "ad94a308dec7d2800893b03f614228c6ad2ef436f963b7c7f9d8dd02e4d0d8de"
+    },
+    {
+      "name": "libdvdread",
+      "version": "6.1.3-r2",
+      "repository": "community",
+      "indexChecksum": "Q1My3SeBAZym5CbRSL/QBQv9BM1DA=",
+      "sha256": "8b20879682f6f6f95765d35f1842a0028c95767706c1eaf6b7f7993b872bcd39"
+    },
+    {
+      "name": "libeconf",
+      "version": "0.8.8-r0",
+      "repository": "main",
+      "indexChecksum": "Q1u7Q1AWeWfMNY/1o+78T+SyBLFBA=",
+      "sha256": "9fc6f6a163a84104a09cea3bf2b482ccf011dd891ee181d5dba3d0288de50360"
+    },
+    {
+      "name": "libepoxy",
+      "version": "1.5.10-r1",
+      "repository": "main",
+      "indexChecksum": "Q1skiknu061wnzMIoIkeHusgn7T4I=",
+      "sha256": "c8715bb7c621272f64ff3ec770d83fa736848135271567f1bbafe5740ff090f9"
+    },
+    {
+      "name": "libexif",
+      "version": "0.6.26-r0",
+      "repository": "community",
+      "indexChecksum": "Q13RLUXG2gbrufI+G0Md+0bdAlWdc=",
+      "sha256": "06bdfeca1c9a735228d2746b3d613225254b3eeff14f4b6dd82caef8a87ddf9c"
+    },
+    {
+      "name": "libexpat",
+      "version": "2.11.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q15J3k0+w+jsuAUyyyGwsle2xjB8s=",
+      "sha256": "1de19ead6e129c911efdee98b13ef20c1fd18cc6d331401a706fb4c09d6c4de8"
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.3-r0",
+      "repository": "main",
+      "indexChecksum": "Q1tN0bWmmXsmRdqfiigGQF//2O+3U=",
+      "sha256": "85c50043a8715625e008c2f1ee84d60797b8dcadc3be467dfe21c36be27567d5"
+    },
+    {
+      "name": "libfyaml",
+      "version": "0.9.6-r1",
+      "repository": "community",
+      "indexChecksum": "Q1Pp4G1o4qwWsOoPZYnGn+9SJXZ90=",
+      "sha256": "fcc17cdf25563316b0326a19638079e5e97975a2dd230d0dfa04b456ce404437"
+    },
+    {
+      "name": "libgcc",
+      "version": "15.2.0-r9",
+      "repository": "main",
+      "indexChecksum": "Q1NoOJLwMJ47t/Uz+sntRVrfWh5is=",
+      "sha256": "d6f0e4e381dc6b91d80d5d9b4754737d31b91397e708a02709eb4bec4fc0c30d"
+    },
+    {
+      "name": "libglycin",
+      "version": "2.2.6-r0",
+      "repository": "community",
+      "indexChecksum": "Q1KRxE01ddOadX/vaJglHNRioNtpI=",
+      "sha256": "0fa12eb28f0b20acb073fd4ce8b1788a79bbc5e11e94d67a1ea2a965bd069899"
+    },
+    {
+      "name": "libgomp",
+      "version": "15.2.0-r9",
+      "repository": "main",
+      "indexChecksum": "Q1uPhC7hr4BgtVM0CKwJPTiR0sLFU=",
+      "sha256": "2813390af58663d351ac0b29b977ccc1f972259d68b5be77ee0a6a7eaaffba55"
+    },
+    {
+      "name": "libheif",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q1z4U9rjHcIp+4oQPMyZfo2ypIUXo=",
+      "sha256": "08e72ff9b5de5828a6dcac3539f493cd5b943cdbd8e64cd6af0093d20bed2e36"
+    },
+    {
+      "name": "libheif-dav1d",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q1YXflVvOdSBI/vWuATbjes4X9VBg=",
+      "sha256": "e51557a3553dede4a6af4b3c92df61f896733323a5e09803a986fc06b14d47e6"
+    },
+    {
+      "name": "libheif-libde265",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q12n6T+aObfGvRlRz28f3GAVsvc6o=",
+      "sha256": "bf58727f26d688dd71c146873cf897166d9e83ab0ede0d7746af14ac96ce4f41"
+    },
+    {
+      "name": "libhwy",
+      "version": "1.4.0-r1",
+      "repository": "main",
+      "indexChecksum": "Q1JyGkEccKCAwLFgRR2CsOPhWjIDk=",
+      "sha256": "07461ca688c2e3866c242ff0436fa7f39b29335b550579aa637ac78091aa5930"
+    },
+    {
+      "name": "libice",
+      "version": "1.1.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1gcOOLX3FtFy/X9amPxPwCk67TM8=",
+      "sha256": "94fd65fe74e7bf9abac9b18f47b126b7e83d1f5f676abd93b2b2acade6be1752"
+    },
+    {
+      "name": "libidn2",
+      "version": "2.3.8-r0",
+      "repository": "main",
+      "indexChecksum": "Q1hcDnl6HGzHVg2JbeNUiRzieGGLM=",
+      "sha256": "8d2e2970cbfa3476dfbcd2c22f5989d558bb6964606a01fd601e13014fe39a4f"
+    },
+    {
+      "name": "libimagequant",
+      "version": "4.4.1-r0",
+      "repository": "community",
+      "indexChecksum": "Q1TRLva4cJVgQpX4RWirhTwaavBy8=",
+      "sha256": "69420672112de7a31851255e5881d390342c2f3f2b388c89f740acf5fda0bf2e"
+    },
+    {
+      "name": "libintl",
+      "version": "1.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1t9l6rhCBxBY2xCXYvrruF0oW5Vc=",
+      "sha256": "2494e90c936d5902c33e938841f7211c6fcf2f1557e81e5aab633ae4cea7ebb9"
+    },
+    {
+      "name": "libjpeg-turbo",
+      "version": "3.1.3-r0",
+      "repository": "main",
+      "indexChecksum": "Q1py9Zlu7tPizqkuPGnV1gxjTeBWA=",
+      "sha256": "cd38d33a3106f2c03ecf2948a21b91a37c99032647e3aee45ce2c7ff86ac5366"
+    },
+    {
+      "name": "libjxl",
+      "version": "0.12.0-r1",
+      "repository": "community",
+      "indexChecksum": "Q1TB2bO4aXohhjasulf7K3zWp2sxs=",
+      "sha256": "a8aa89ab7150ec393033811a8f3ffa34e386a5791f48e0cf2dae2dde911777b0"
+    },
+    {
+      "name": "libmagic",
+      "version": "5.48-r0",
+      "repository": "main",
+      "indexChecksum": "Q1z0/JlKr1k3AW7lSqFRr+oRSkYzo=",
+      "sha256": "263e5e6bb9f48f0d399ec1c70a57acde88b6c46767fbb25f4bcfe352a91ffbe1"
+    },
+    {
+      "name": "libmd",
+      "version": "1.3.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1S16gGADggo+13DELGoHTM5b7FdI=",
+      "sha256": "1dd50d0c03dd54c413ee3f21e70355859f5b6651bab0d0b7868fdeaf6d6a62f1"
+    },
+    {
+      "name": "libmount",
+      "version": "2.42.4-r3",
+      "repository": "main",
+      "indexChecksum": "Q1BFbkxZT+T3A4k8cF8Lkkbl/MNgA=",
+      "sha256": "1bf855470db4d8d7c2e0ecc64481fee827b84b4f690a9d249a7b87ef4b96a2cf"
+    },
+    {
+      "name": "libmypaint",
+      "version": "1.6.1-r0",
+      "repository": "community",
+      "indexChecksum": "Q1NUgJS116vdpXSz4Bj5TfovaWrZY=",
+      "sha256": "b29110f3693900b253490839717fb9c10223a72f88ff38480376a654f1c61df7"
+    },
+    {
+      "name": "libncursesw",
+      "version": "6.6_p20261114-r0",
+      "repository": "main",
+      "indexChecksum": "Q14fF0249DmfIFKeHKIzzcSwUfIgQ=",
+      "sha256": "33a6a5597ced274e2db7de049b19a186444e166b405037646bf69e2280caa170"
+    },
+    {
+      "name": "libogg",
+      "version": "1.3.6-r0",
+      "repository": "main",
+      "indexChecksum": "Q1+SX1/In2mm5xxzvwkXJvnWvxmw0=",
+      "sha256": "90363a991411be48df6a6c890258c80f20372501c1040f8c677b0a35ef5bc886"
+    },
+    {
+      "name": "libopenmpt",
+      "version": "0.8.10-r0",
+      "repository": "community",
+      "indexChecksum": "Q1VmyBkFmlCnIAdhy6dbegtSieMOM=",
+      "sha256": "c580991238cd839b38810a8ef00c6ff6a07894ab8e272813bb63b52abdaa511f"
+    },
+    {
+      "name": "libpanelw",
+      "version": "6.6_p20261114-r0",
+      "repository": "main",
+      "indexChecksum": "Q1Ed4tpJqyeY9LnZJ3YVobH+jVdeI=",
+      "sha256": "af699ab9dcdd39a75cc73401c49d24ee9e8a7428272a314dc7c3fb721a02f645"
+    },
+    {
+      "name": "libpciaccess",
+      "version": "0.19-r0",
+      "repository": "main",
+      "indexChecksum": "Q1oy5bMd4qgv23uTFpl3TvdtODlfo=",
+      "sha256": "2268138444221f96f98dcdd946c69fd957c3b258ef6f6c9e1eaea04860e90590"
+    },
+    {
+      "name": "libpng",
+      "version": "1.6.59-r0",
+      "repository": "main",
+      "indexChecksum": "Q1sRZ1sPe3ARq5UxekvdNPj+mWJcY=",
+      "sha256": "74a7ac68ee23375aaa56421538d43bd9b47eb2470b16786d63550b1123943e9d"
+    },
+    {
+      "name": "libpsl",
+      "version": "0.21.5-r3",
+      "repository": "main",
+      "indexChecksum": "Q1UBqIdMGSg6JpxKJhM8mOxwxL4vA=",
+      "sha256": "1fe08cbf8c39359b30b08bbf79b26a8e3c8c09314401241c7ddede39d83967b8"
+    },
+    {
+      "name": "libraw",
+      "version": "0.22.2-r0",
+      "repository": "community",
+      "indexChecksum": "Q1h4/9UjRjrrPeC41Ufy3FclXpUic=",
+      "sha256": "a3dc60583a7b5dba8f3a6c276c60d368c1a1a18cf4b2266155da203c824868d3"
+    },
+    {
+      "name": "librist",
+      "version": "0.2.15-r0",
+      "repository": "community",
+      "indexChecksum": "Q1pvOIomy/nPAeLTbXhHuMP4VlLfI=",
+      "sha256": "f3119852b29d8422dcf55ae95a53d436df9c6430310cf69827d51ef45d2293e7"
+    },
+    {
+      "name": "librsvg",
+      "version": "2.63.4-r0",
+      "repository": "community",
+      "indexChecksum": "Q1+DpdF5yJnCJo86RxBG786UpDgYQ=",
+      "sha256": "dbaff8531e868482e4ee240268c6605f278fd2c03f4a2eeb78b916a056b1c676"
+    },
+    {
+      "name": "libseccomp",
+      "version": "2.6.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1YULdeB1M4RQTEUOOcAOLNIpqaPY=",
+      "sha256": "48ba28d9fc30ddb82e3c332145d5079bb6edd9020b6eebf606d209ee04115b42"
+    },
+    {
+      "name": "libsharpyuv",
+      "version": "1.6.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1gJdtXF4I6IWt/uApPlhoPhW4xQI=",
+      "sha256": "ef0c124434a6aba6f7c9c5c2c232c2a97d511b9044013ed1ac690cae2532acff"
+    },
+    {
+      "name": "libsm",
+      "version": "1.2.6-r0",
+      "repository": "main",
+      "indexChecksum": "Q118eCMTiS/95punQOQi9l5JY4vu4=",
+      "sha256": "2b3642767ce925367e5cd02afcae73ce430be8f16e8a2c85497d328ace32f2c6"
+    },
+    {
+      "name": "libsodium",
+      "version": "1.0.22-r0",
+      "repository": "main",
+      "indexChecksum": "Q1LWKnYD8xAVxsuR7zmFVXCXapAXs=",
+      "sha256": "e60bd94bd5b0798d3d461d52474f9834b9d22cf2d6e001f1a1e82371ff023362"
+    },
+    {
+      "name": "libsrt",
+      "version": "1.5.5-r0",
+      "repository": "community",
+      "indexChecksum": "Q1m0pjZ065iAugWf0ZiexxcmW/0E4=",
+      "sha256": "943faa75cc6508a82dc4b4377f8fcdeef8effcd2d90de5e5f17340adb9219951"
+    },
+    {
+      "name": "libssh",
+      "version": "0.12.2-r0",
+      "repository": "community",
+      "indexChecksum": "Q1huAEXKibRDM4+upYtseUr52Imz8=",
+      "sha256": "cfa9218a5e10bb72c06150f22dc1a7e1fc929066d82a9b564260415a1baf4036"
+    },
+    {
+      "name": "libssl3",
+      "version": "3.5.10-r0",
+      "repository": "main",
+      "indexChecksum": "Q1B5XADnscYAor4OnHRLQfgw+Ks/k=",
+      "sha256": "599e7da3c161853553e3c8ab372b8517afdf3465dd1331684b61a34207e74570"
+    },
+    {
+      "name": "libstdc++",
+      "version": "15.2.0-r9",
+      "repository": "main",
+      "indexChecksum": "Q1ygfrn0wRDiDT1Drf3NgbkjaBEfA=",
+      "sha256": "c43039a3fcb19da9d81497b1a6143e77815ad84ec473ca3b63e11de5d8704775"
+    },
+    {
+      "name": "libSvtAv1Enc",
+      "version": "4.3.1-r0",
+      "repository": "community",
+      "indexChecksum": "Q1SkeX4ljlNbpaXIzbiS8k+BnyWA0=",
+      "sha256": "6cb15fe9043a7f518529d5f86339d5dcc6f5028517ad63cbc6ba6be20c7210b1"
+    },
+    {
+      "name": "libtasn1",
+      "version": "4.21.0-r1",
+      "repository": "main",
+      "indexChecksum": "Q1OVxuxPsdfRKd0Xn3ZTtvkLNvrTM=",
+      "sha256": "103e00b2450990f6936dde1c362e8abe505e600428bd8d49d984d767e1ea5bb3"
+    },
+    {
+      "name": "libtheora",
+      "version": "1.2.0-r1",
+      "repository": "main",
+      "indexChecksum": "Q1TEaffjiZRleqJ4yBluzrXiomSjU=",
+      "sha256": "2bd51be10c02f302dabe2452c7ee9768c9285697f39045284175a1e9c107d74b"
+    },
+    {
+      "name": "libudfread",
+      "version": "1.2.0-r1",
+      "repository": "community",
+      "indexChecksum": "Q1w+SONOFcEjgL41f7GCMThNK8r+0=",
+      "sha256": "de5315888a015e15feb3a9500ebb1eef267ab6e4cbb2e0a9bd67053b9f1949b2"
+    },
+    {
+      "name": "libunistring",
+      "version": "1.4.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1KrR4eM04gRWbWPqKBA8eFogEZL0=",
+      "sha256": "801fc51e2b6dcdbff14b2a0617598cea071473517710e2fafa6b021cb269503b"
+    },
+    {
+      "name": "libuuid",
+      "version": "2.42.4-r3",
+      "repository": "main",
+      "indexChecksum": "Q17lB9D3NgJBzmtquaXtCzpJQdtuo=",
+      "sha256": "178ff521fb3bce904d3d4f3d6147dc5295379f9938fa82639c98a4605aa936dc"
+    },
+    {
+      "name": "libva",
+      "version": "2.24.1-r0",
+      "repository": "main",
+      "indexChecksum": "Q1ixqIjpm9OdkSlRv6RYTMQSvAN60=",
+      "sha256": "1a045a0539c64390ef17754bc68d511cc3531c3a574c3e71a0dd45a18d97fc57"
+    },
+    {
+      "name": "libvdpau",
+      "version": "1.5-r4",
+      "repository": "main",
+      "indexChecksum": "Q1rUw0yb+U2KMU7ePj8aIMK7LyStE=",
+      "sha256": "4928314080df5045e6f6ecfb5e2e88c50c4669cb21d726a91f085e815622f2b5"
+    },
+    {
+      "name": "libvorbis",
+      "version": "1.3.7-r2",
+      "repository": "main",
+      "indexChecksum": "Q16Pqg5OstX3U4xeXbWq7sKalidFs=",
+      "sha256": "9c3fc937c78e2d6680f7d9c5f62baa4f17d0d631132f91e0bb499992f2847fc5"
+    },
+    {
+      "name": "libvpx",
+      "version": "1.17.0-r0",
+      "repository": "community",
+      "indexChecksum": "Q1AABLa7PdJnU4r65UHtvJSfCdLk0=",
+      "sha256": "1c7deb9ce01ba5b2e5cefbb2f7eaf6c3779267aacb3b9b3ddedddc69d3054ee5"
+    },
+    {
+      "name": "libwebp",
+      "version": "1.6.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1r0rGBNiTSnSjqOrPS2thlzjscHM=",
+      "sha256": "7346d13f0e0a0fb7a8bb701d80ff1eff6749c61bc3e43839d70cfd0bcfebdec4"
+    },
+    {
+      "name": "libwebpdemux",
+      "version": "1.6.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1pMN4u0eNQHc+7s63bfAbKXQUWLQ=",
+      "sha256": "1b66290b8463f10484ae197a7a9033714945c56d24a05e2d3624bb70540d2380"
+    },
+    {
+      "name": "libwebpmux",
+      "version": "1.6.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1G0sJEizns54l6yg0waH9wJmxFPI=",
+      "sha256": "210d9473a2754f62dbcd6a5a3da1d6c11e260e8c5ce02f4d1f480ee96691e061"
+    },
+    {
+      "name": "libx11",
+      "version": "1.8.14-r0",
+      "repository": "main",
+      "indexChecksum": "Q1Lhh4MmJu72dNhuKUbXmehpLzrR0=",
+      "sha256": "fefd1958f98d6d1e0a9568f677b79f47ef23e06f36c1c43aed951b611f8e6614"
+    },
+    {
+      "name": "libxau",
+      "version": "1.0.12-r0",
+      "repository": "main",
+      "indexChecksum": "Q17xm500RL6klBfzQ1XL/bbISKLzI=",
+      "sha256": "b28df2ffdc4ab2cb52532400e5038d85e412fc0ff0b143bdd86b1b1c8486705d"
+    },
+    {
+      "name": "libxcb",
+      "version": "1.17.0-r2",
+      "repository": "main",
+      "indexChecksum": "Q1zgZ7JMtIUZM39bcoLSeuT5037xE=",
+      "sha256": "7aa0f539890f3545581c7742042f799d98ef1dbf12da7f090f498ef4810fb80f"
+    },
+    {
+      "name": "libxcomposite",
+      "version": "0.4.7-r0",
+      "repository": "main",
+      "indexChecksum": "Q1F3hkBOEhpnQx0IiNMh1ecqJqPyE=",
+      "sha256": "3ca52cc5f6468b7d98d39feba18d90355d6bb3676ff69f0b447c32ac37b36eee"
+    },
+    {
+      "name": "libxcursor",
+      "version": "1.2.3-r0",
+      "repository": "main",
+      "indexChecksum": "Q1HHF8T711iAmXGq7ufEBrNvwbE+4=",
+      "sha256": "2e561c6734e034af7f501eef9cd1046fcc7d571a2e8cdc19f4939b2f23c2a620"
+    },
+    {
+      "name": "libxdamage",
+      "version": "1.1.7-r0",
+      "repository": "main",
+      "indexChecksum": "Q1zU2LbGgECJLHDEZnL3McluNfMBs=",
+      "sha256": "73f857857dc3dc63fffa84dd91a46f1882783197da0baa54a4aaa4e1ac7cedea"
+    },
+    {
+      "name": "libxdmcp",
+      "version": "1.1.5-r1",
+      "repository": "main",
+      "indexChecksum": "Q1Evf4G1xCLq5vmaGMWzcZwAGTNIE=",
+      "sha256": "a86685da5f93bb4884191184746007a29fce1fc1b9c10c85536de9cb9ee6cc9a"
+    },
+    {
+      "name": "libxext",
+      "version": "1.3.7-r0",
+      "repository": "main",
+      "indexChecksum": "Q1r2KTlbBzMelWQDPoEuJnrDzQKxk=",
+      "sha256": "abb8f1a862963e1c6ccde8e8fbc9618f04f76555fac665c4193e81bf25362fd8"
+    },
+    {
+      "name": "libxfixes",
+      "version": "6.0.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1PfVqbQBmQ7O9thXYZeW3Wt8ybzQ=",
+      "sha256": "c4306870c80da056e799c96359890e11c393a66072bbcb42ac9329a7ce78de21"
+    },
+    {
+      "name": "libxft",
+      "version": "2.3.9-r0",
+      "repository": "main",
+      "indexChecksum": "Q1dpyUaOMr6SkJV+hYMMPpvU/bbFo=",
+      "sha256": "f7bd010daf987cd73f7eff61b594e9e1a7f7230087721b9795884e4b11b8c6d5"
+    },
+    {
+      "name": "libxi",
+      "version": "1.8.4-r0",
+      "repository": "main",
+      "indexChecksum": "Q1+oI/mR/c+T/iHtaz7hUPt5d2I0g=",
+      "sha256": "d897b1c90bd2ab9d310fb7368ea6edde340e23e74556b9e1c6f49272406058f9"
+    },
+    {
+      "name": "libxinerama",
+      "version": "1.1.6-r0",
+      "repository": "main",
+      "indexChecksum": "Q1bolgJdA9LbWEvqGRlo5hN8kk/Xk=",
+      "sha256": "d412aeea72cb24b85d634f16334103ea97827d20c9ba8d314bb146002496aad7"
+    },
+    {
+      "name": "libxkbcommon",
+      "version": "1.13.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1k7Dexf4dZqczolnZFezwybAojvw=",
+      "sha256": "375879b718dc4f660e5b679a2b77a05760bcb42432416e8355bc934788c7bc1f"
+    },
+    {
+      "name": "libxml2",
+      "version": "2.13.9-r5",
+      "repository": "main",
+      "indexChecksum": "Q1XANbZoNV93v34ltYnbCNwEYPJPM=",
+      "sha256": "3b6207c38bffbab655ebeaa3e93bb456e5df9dd437beffd50aa326f052d81e15"
+    },
+    {
+      "name": "libxmlb",
+      "version": "0.3.30-r0",
+      "repository": "community",
+      "indexChecksum": "Q1SUHl/C07ojT2Kc+FWhCv3y2hwXw=",
+      "sha256": "2cae07ea74cf32627e226bad827dd4e06177f66bb72fcd913de4f38d7c234887"
+    },
+    {
+      "name": "libxmu",
+      "version": "1.3.1-r0",
+      "repository": "main",
+      "indexChecksum": "Q135wQ2YrGg8ll0CFqvbGo/8FdA44=",
+      "sha256": "bb4076c0e868cff59a5fb1d64ca90c3ece44ba162115651edd225e4e91d0e2ec"
+    },
+    {
+      "name": "libxpm",
+      "version": "3.5.20-r0",
+      "repository": "main",
+      "indexChecksum": "Q1WY3GlsEigaoRYnSg/lGg1AxmKTo=",
+      "sha256": "e97d172bae43273dabacbeac8af9234861e0c4dae9f8860101b9826ebc24c813"
+    },
+    {
+      "name": "libxrandr",
+      "version": "1.5.5-r0",
+      "repository": "main",
+      "indexChecksum": "Q1e0NN4wAR2OhUwrUZU8fd15wPUFE=",
+      "sha256": "90f663e01f422556ed7f512979d0a6e60549036a71827c15122181086e6ec416"
+    },
+    {
+      "name": "libxrender",
+      "version": "0.9.13-r0",
+      "repository": "main",
+      "indexChecksum": "Q1Yw0q5Zr70TKdELqyaVK2xRj/FFE=",
+      "sha256": "1607a272ee61431e6a7c0f10200c40693f00ebb1e39184bf412f1202be21b38c"
+    },
+    {
+      "name": "libxt",
+      "version": "1.3.1-r0",
+      "repository": "main",
+      "indexChecksum": "Q1r0fSDlK81fU84qup6KAbQV7kYNk=",
+      "sha256": "f752729dc985d2f2f60b4e1b5f64f9bfa1d51c27f600a3d4474e476c7d97e58f"
+    },
+    {
+      "name": "libzmq",
+      "version": "4.3.5-r2",
+      "repository": "main",
+      "indexChecksum": "Q10dZSIwqT2kOR7vzqakIywQeh0Rk=",
+      "sha256": "14312c591ecb90690fa818f4d1d92928fdb8bfc8c3c659966e4aa676658bc252"
+    },
+    {
+      "name": "lz4-libs",
+      "version": "1.10.0-r1",
+      "repository": "main",
+      "indexChecksum": "Q1E5gr97MrrMmtkkd6twNDT7UMdSg=",
+      "sha256": "a261f4c1a516a5a717c41b1ecbfc8c7a8c2d517879ffa70c5e78181b16927901"
+    },
+    {
+      "name": "mbedtls3",
+      "version": "3.6.8-r0",
+      "repository": "community",
+      "indexChecksum": "Q1jUBwsdEb6FtqfFWdbTZf5hUszcU=",
+      "sha256": "e42a51c0a12f99a9e3990449ef0c27d134116d05a80770b274aa86b9ca86a94f"
+    },
+    {
+      "name": "mpdecimal",
+      "version": "4.0.1-r0",
+      "repository": "main",
+      "indexChecksum": "Q1RM3xMeJi9HDFZ2W56S/5mXD9MMQ=",
+      "sha256": "b647b720e46e6ef20954dff6c1c5e41958d15ac896c5f0588e400efe637a8039"
+    },
+    {
+      "name": "mpg123-libs",
+      "version": "1.33.7-r0",
+      "repository": "main",
+      "indexChecksum": "Q1ssXVf2mH55aAGoUB84Oo5fOJZ3M=",
+      "sha256": "453ec0b32d0f2874d25c5e9a6a0d6c8741a89a1f2f8f1e94663b751af3959885"
+    },
+    {
+      "name": "ncurses-terminfo-base",
+      "version": "6.6_p20261114-r0",
+      "repository": "main",
+      "indexChecksum": "Q1rH5OmSd19OVlp7XiRiydjLl0iG4=",
+      "sha256": "cd4968a52a48151b77f4b836dfe66e0126f84d8291c7253e2de8df69095cf478"
+    },
+    {
+      "name": "nettle",
+      "version": "3.10.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1Ks++QtLz5YIMG7rUJpuTssEM0dw=",
+      "sha256": "dd8c75dbcd923a288d322301aed4343673e84c7ec599d20a47445487592e6f02"
+    },
+    {
+      "name": "nghttp2-libs",
+      "version": "1.71.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1If+vMVI1pVsr2VShxY3KQkipbRk=",
+      "sha256": "62b8eaab0521a92640c77afaeef1316a3e1a78b76ae5dc47678df625183cd228"
+    },
+    {
+      "name": "nspr",
+      "version": "4.38.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1WqZhLj2gHYiMitiUGn5mFWyEJK8=",
+      "sha256": "672faeb3c6f32f955f2b55a94a5eb4b753955d80e8a4e6b52a3040604167b7c4"
+    },
+    {
+      "name": "nss",
+      "version": "3.134-r0",
+      "repository": "main",
+      "indexChecksum": "Q1Q99Ma8OZqJiFChS/nIgckKk+Cd0=",
+      "sha256": "b414a277fbe53dc60aa6608f592ed4338795653803e643e738fe46a948bd26a6"
+    },
+    {
+      "name": "numactl",
+      "version": "2.0.19-r0",
+      "repository": "main",
+      "indexChecksum": "Q1IhtJGcp/UZw08hkd16jzn6iB/ts=",
+      "sha256": "cd5749f4b9985599d490013e51818c4fffe49c5b99dfa2b32854c1943cd05177"
+    },
+    {
+      "name": "onetbb",
+      "version": "2023.2.0-r0",
+      "repository": "community",
+      "indexChecksum": "Q1Ts4K2BTcAYYPjDg+7vELxkxtnoA=",
+      "sha256": "38242311ea2a108ba7dc7028049a3bcd57fcc63b3118b69bf7be58b8aef24c70"
+    },
+    {
+      "name": "openexr-libiex",
+      "version": "3.4.19-r0",
+      "repository": "community",
+      "indexChecksum": "Q1sCCkSLh69m60R9xlVAewYLk04gQ=",
+      "sha256": "1979aecb220750071647d936e26374aa297527ba113c5f5e9da04a981a945a15"
+    },
+    {
+      "name": "openexr-libilmthread",
+      "version": "3.4.19-r0",
+      "repository": "community",
+      "indexChecksum": "Q1/+uwB5t4ntnWCOyqDuMXFzY2vKA=",
+      "sha256": "09042311036b2c14643acb8617d53e283bd761c7611431795c7f276bf38c58b1"
+    },
+    {
+      "name": "openexr-libopenexr",
+      "version": "3.4.19-r0",
+      "repository": "community",
+      "indexChecksum": "Q1hKRFZSZZMfvs07vCMph9ezrmpdg=",
+      "sha256": "4369e71451d5c4e39feb5b8d5475b158fa5f4e546cd4480e9ed1e7c89532a3a8"
+    },
+    {
+      "name": "openexr-libopenexrcore",
+      "version": "3.4.19-r0",
+      "repository": "community",
+      "indexChecksum": "Q19PK5SWTo4JgrhUVj0KixyGAOidQ=",
+      "sha256": "202b771cf813013e04616b568a8b67e047e94fe3f0f0def3583baaf4b3b03b38"
+    },
+    {
+      "name": "openjpeg",
+      "version": "2.5.4-r2",
+      "repository": "main",
+      "indexChecksum": "Q1dKBDtKv9msL5UFC6dbivL1gxAn4=",
+      "sha256": "86416d5ddab1072082758c1924308801e23e1021f35c1e58811b747f57df9852"
+    },
+    {
+      "name": "opus",
+      "version": "1.6.1-r0",
+      "repository": "main",
+      "indexChecksum": "Q1D09sY7vkiR+MuoATlSgNUY0Vfc4=",
+      "sha256": "3dba0a57ec656d53bf74c9836254859c3685b20f0d4d4bf17571b8608aaaa8c6"
+    },
+    {
+      "name": "p11-kit",
+      "version": "0.26.2-r1",
+      "repository": "main",
+      "indexChecksum": "Q1MckoBirRFepGpkylrNo/E7kdxEM=",
+      "sha256": "0e0e79d54d72307780d24a65e85e0aa393a23e5d906351f55a39558c1c08f0a3"
+    },
+    {
+      "name": "pango",
+      "version": "1.58.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1nOr4XTj2PN8dpSzAgUpWII16VF0=",
+      "sha256": "cbb908333350d64487809d894cb5871d591b92371983c9df0c0d9b5ae4ab9a69"
+    },
+    {
+      "name": "pcre2",
+      "version": "10.49-r0",
+      "repository": "main",
+      "indexChecksum": "Q129qUBDbBx0hWFK0n6rvlIqAZ0rM=",
+      "sha256": "7d05ae7554ef131759c854469af8229ee9ba23ce0cd6f382f1b91a1ec1781430"
+    },
+    {
+      "name": "pixman",
+      "version": "0.46.4-r0",
+      "repository": "main",
+      "indexChecksum": "Q1ELQE7LQ7kxDusuBRWZz7dgJpVAY=",
+      "sha256": "64c6f3069d5603290e5fc6145d4f3a0845e4a74b8d90ae9de973ee36192684a2"
+    },
+    {
+      "name": "pkgconf",
+      "version": "3.0.11-r0",
+      "repository": "main",
+      "indexChecksum": "Q1xQDxfZt4ERod9Njyewkj+A9gOug=",
+      "sha256": "4a83f0101015201d65c2e2a48a3c5996b08a9060f5c024656c3196d8e26131c2"
+    },
+    {
+      "name": "poppler",
+      "version": "25.12.0-r1",
+      "repository": "main",
+      "indexChecksum": "Q1ckC8m8qQ+15AWT8tsF0e0NnqnaM=",
+      "sha256": "5d6b5dd5453ceae739a39338618c29db81fc31f897a528d70d988f9a6fe363e2"
+    },
+    {
+      "name": "poppler-glib",
+      "version": "25.12.0-r1",
+      "repository": "main",
+      "indexChecksum": "Q1Ar+p58yyW5h2aEUJ0gLhsu9CjDo=",
+      "sha256": "8999cd9170a1d0c449f60e8df8e7760ef399dab827286e9eda85604ab84fc054"
+    },
+    {
+      "name": "py3-cairo",
+      "version": "1.28.0-r1",
+      "repository": "main",
+      "indexChecksum": "Q1z7udKKQquqqNIybuANPLMDm2sMs=",
+      "sha256": "5e81e33f9669b1540e3050fa872be72de1e6e8ba15233f56dab5a56e439dbe43"
+    },
+    {
+      "name": "py3-gobject3",
+      "version": "3.58.1-r0",
+      "repository": "main",
+      "indexChecksum": "Q1mhmfCGfyJMjFvtVfifsRKZrYV+s=",
+      "sha256": "0ee79b66ee41eeb40b4e11e94bf9096c929777c027ba77204a692162566ddc0a"
+    },
+    {
+      "name": "python3",
+      "version": "3.14.11-r0",
+      "repository": "main",
+      "indexChecksum": "Q1qN4hBU6orcdJi8zX+lJJds2TtuU=",
+      "sha256": "5066381d13f2ec4a621012a2d83a052d84b20925528335438a11059660073907"
+    },
+    {
+      "name": "rav1e-libs",
+      "version": "0.8.1-r0",
+      "repository": "community",
+      "indexChecksum": "Q1KM6G+2XifIwzVwIY/Lk/+S19ZDc=",
+      "sha256": "f2ab8ce1d59b010577b8771d4e3df5232fd2a33a4406a925ad0c6bcb95c4dcf0"
+    },
+    {
+      "name": "readline",
+      "version": "8.3.3-r1",
+      "repository": "main",
+      "indexChecksum": "Q1QXpUotkNNmRE755xRYKAX+nZQMs=",
+      "sha256": "cb6835c250e155df7dc6a183e676a01c7e8858c08119769c167dd64a397e79da"
+    },
+    {
+      "name": "shared-mime-info",
+      "version": "2.4-r7",
+      "repository": "main",
+      "indexChecksum": "Q1NbmwhvIGpfBxbdmZc33lwy3or0Y=",
+      "sha256": "a05b41fdfbffa3e1902e7f1b8404c0e8d3eea6103df7e03340c4d3a350757cac"
+    },
+    {
+      "name": "soxr",
+      "version": "0.1.3-r7",
+      "repository": "community",
+      "indexChecksum": "Q1w1UUPhlTusnN4GeHcvFnRxNP5gA=",
+      "sha256": "7a2cee8c1f66fcd8802474e718627d09e3d1cdbeb1ea07d415ab280514d3ae2b"
+    },
+    {
+      "name": "sqlite-libs",
+      "version": "3.54.1-r1",
+      "repository": "main",
+      "indexChecksum": "Q18pAAlDcs00dP6tIIbI3ZBSQIlSU=",
+      "sha256": "77338193d8602310a5b9ce34cba8c195af92831ef1aaf2edd14fb691d2da8425"
+    },
+    {
+      "name": "tiff",
+      "version": "4.7.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1bpueqrXv7b8xtJV2B6qFfwknAuc=",
+      "sha256": "f54c44c300f5a5da748c6cc5e34c9319a348dec08c5579fc8e4b61d547bdb19a"
+    },
+    {
+      "name": "vips",
+      "version": "8.19.0-r0",
+      "repository": "community",
+      "indexChecksum": "Q1ouZ5tXVMb2Abh2F0Uf5XYRwpnVo=",
+      "sha256": "06b25e5bcce75bc1dfded2bca77aa70c8a0a4d96f7afba4261ac5a98656e9100"
+    },
+    {
+      "name": "wayland-libs-client",
+      "version": "1.26.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1vR7fRwqjoS+OJ4vIeopu7+rMH/s=",
+      "sha256": "39096be8e4a0d464308c3802d4911dd64f3027e5d01ab32bb4621d5077b2b7c9"
+    },
+    {
+      "name": "wayland-libs-cursor",
+      "version": "1.26.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q18Ver55x8pavQxpxuHaiH6ZPOMvU=",
+      "sha256": "153cd83adeae46b4c7a744359fffc8df75f6c482cb96944fd3ad195999b5e253"
+    },
+    {
+      "name": "wayland-libs-egl",
+      "version": "1.26.0-r0",
+      "repository": "main",
+      "indexChecksum": "Q1QB3Yjja5FzsWDnZMWg8KbxW/tU0=",
+      "sha256": "54451ded8b15d1881aa5440ab1219c6934d74ad69171595ca4342cc6193b98eb"
+    },
+    {
+      "name": "x264-libs",
+      "version": "0.164.3108-r1",
+      "repository": "community",
+      "indexChecksum": "Q1D8eYy7QIvzlMBHpjiUazdjrOqgc=",
+      "sha256": "068789e513e6b15f0b7d0c7fff4a30e7190f0051f3ef6259da1555e3ef943ece"
+    },
+    {
+      "name": "x265-libs",
+      "version": "4.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q18m8GfVjc0yXibOG0uSkhb6PsiN4=",
+      "sha256": "6cddc481232db451ac907085c7d2eacc6a11235e576d2d75a643f1f3668d1e91"
+    },
+    {
+      "name": "xdg-utils",
+      "version": "1.2.1-r1",
+      "repository": "community",
+      "indexChecksum": "Q1jtmOmRCz6c3GrQy02ylTUBw4/8Q=",
+      "sha256": "a307c94a344231b845198b87bf9aa13138da65a862ec9fa2b10389bfd350f8dc"
+    },
+    {
+      "name": "xkeyboard-config",
+      "version": "2.49-r0",
+      "repository": "main",
+      "indexChecksum": "Q17z6Lr27MSphGfTPeL0aN/FFU4nc=",
+      "sha256": "75244d68a25271ed9d3738164af482a6f04796ad3932da518cf72470f55f6547"
+    },
+    {
+      "name": "xprop",
+      "version": "1.2.8-r0",
+      "repository": "community",
+      "indexChecksum": "Q17PtIW0zKoUqWcpJQlpXGMvMpO30=",
+      "sha256": "ceb987eadd42901a0e3ea5abbefbd9bf2d34e4d80ad94a3899efc8451cb661bc"
+    },
+    {
+      "name": "xset",
+      "version": "1.2.5-r1",
+      "repository": "community",
+      "indexChecksum": "Q17Vy04Ai0VGv0hZ6seL09VqQlFFc=",
+      "sha256": "8c245dd287181e515e45638be3b377bf371a4c7a0508c203dba3fbf725b59804"
+    },
+    {
+      "name": "xvidcore",
+      "version": "1.3.7-r2",
+      "repository": "community",
+      "indexChecksum": "Q1g4JfQsKLlFM068040F8k9S51wzE=",
+      "sha256": "a572c0777fc3f1008ee707660103d9bbd72f3f56488fc41cc85b3fd83073bd0d"
+    },
+    {
+      "name": "xz-libs",
+      "version": "5.8.5-r0",
+      "repository": "main",
+      "indexChecksum": "Q1gs5GLfM45O+wPL5IHfRYXSsmk1M=",
+      "sha256": "0027edbb58efe14f964de95a2fdda496b34abd195c3ba3c32254f768688a0200"
+    },
+    {
+      "name": "zlib",
+      "version": "1.4-r0",
+      "repository": "main",
+      "indexChecksum": "Q1OHeFdCLsMRwyLt8GTzfKSOXogaE=",
+      "sha256": "dd5fd78f4a41e92bb11a06c8895dd1f751ed77b12b17a8e9df4a7920520f8bb0"
+    },
+    {
+      "name": "zstd-libs",
+      "version": "1.6.0-r1",
+      "repository": "main",
+      "indexChecksum": "Q1gZF9kPm31NbtfYWHPqAg90nL0oo=",
+      "sha256": "550368c84713ae0b199e2acdeb2151310b97688f2c8cc89f71ffa8870dc03d30"
+    }
+  ]
+}
