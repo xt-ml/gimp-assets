@@ -12,6 +12,7 @@
     }
   },
   "preinstalledPackages": ["musl"],
+  "includeInstallIf": true,
   "roots": [
     "adwaita-icon-theme=51.0-r0",
     "font-noto=2026.12.01-r0",
@@ -53,6 +54,13 @@
       "repository": "community",
       "indexChecksum": "Q12Q47reZGYupPyu2Zu9xZYvg7VCU=",
       "sha256": "4ad549a3c087ce66f77bb924a566b87930251a87b122c8b1c5e754d787f17483"
+    },
+    {
+      "name": "at-spi2-core",
+      "version": "2.62.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1N8dF92nExY5jbcK5raCFyMwdPIs=",
+      "sha256": "1f45b8c9cbdbb9812448e47f14578db80404a3580cc84d51b38c2f15e85d58be"
     },
     {
       "name": "at-spi2-core-libs",
@@ -326,6 +334,13 @@
       "repository": "main",
       "indexChecksum": "Q1bNoJQdOuaUgaVfykUYg1B+huMy0=",
       "sha256": "d3ec88221047146884832095b62cce14815842b9b3ceb302626a182b6a2ac2e3"
+    },
+    {
+      "name": "glycin-image-rs",
+      "version": "2.2.6-r0",
+      "repository": "community",
+      "indexChecksum": "Q1bqV/DAXCpjlYafVVX0bOZIqRU+8=",
+      "sha256": "9605a35273dd1fc694ae9c344edafab5f3647b3af39ef07ce650d534d410dd28"
     },
     {
       "name": "glycin-svg",
@@ -629,6 +644,13 @@
       "sha256": "08e72ff9b5de5828a6dcac3539f493cd5b943cdbd8e64cd6af0093d20bed2e36"
     },
     {
+      "name": "libheif-aom",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q1GtpN4NsXF1AIqc+YJbKQV8sUplo=",
+      "sha256": "2dd3a4040357132c232754129c04291a0804ff29f7d6e620d966ee955b5765ef"
+    },
+    {
       "name": "libheif-dav1d",
       "version": "1.23.7-r0",
       "repository": "community",
@@ -636,11 +658,60 @@
       "sha256": "e51557a3553dede4a6af4b3c92df61f896733323a5e09803a986fc06b14d47e6"
     },
     {
+      "name": "libheif-ffmpeg",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q1CvJrCkR+nTm27TW8fn0wDt80Tlw=",
+      "sha256": "01dad26a7887376df06d7b6236a5cd01ff71dae9ca5cda1d1d2b461e78c40528"
+    },
+    {
+      "name": "libheif-jpeg",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q1haR7O6bp/3YK/nfZ7qpZmvt0yvs=",
+      "sha256": "a0e7d9cfe501c0a8a846dfb5aa0158db05426849eecf33ec148736bbb3dfeabd"
+    },
+    {
       "name": "libheif-libde265",
       "version": "1.23.7-r0",
       "repository": "community",
       "indexChecksum": "Q12n6T+aObfGvRlRz28f3GAVsvc6o=",
       "sha256": "bf58727f26d688dd71c146873cf897166d9e83ab0ede0d7746af14ac96ce4f41"
+    },
+    {
+      "name": "libheif-openjpeg",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q17ClQeOQ4OrC0ViDqM+LpVg5YT8s=",
+      "sha256": "34f6057b5a97a659f4738484c9aececbbef77c4a96184b71ff7483f2eb9e3e09"
+    },
+    {
+      "name": "libheif-rav1e",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q1p1gItC+f7DqMh0LAkFfMmPRIUPA=",
+      "sha256": "1c588b30ee5ba62f20f4c6a9684bb7ca49518e1641bfc6eada3f59d79233d05c"
+    },
+    {
+      "name": "libheif-svtenc",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q1D+tRYFDwWa7PYykQX3YxaoXZUvQ=",
+      "sha256": "ff710516e9d887d7dfaae90f56dff5402c2a5239555c889483dd293be8690493"
+    },
+    {
+      "name": "libheif-x264",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q1C/cctOQDemin8oMWguszAoDtymQ=",
+      "sha256": "59132727cf2e066a8dcc14ddd72d6681d046b37b2a85df05f4c16148edcbaccb"
+    },
+    {
+      "name": "libheif-x265",
+      "version": "1.23.7-r0",
+      "repository": "community",
+      "indexChecksum": "Q1NmQ/RGyRIsrz+MZLLHQ7migiXVw=",
+      "sha256": "65d1790a0078adb1ccb8c52add47dc2181f29242837e8626013bcbbb30b578f8"
     },
     {
       "name": "libhwy",
@@ -1077,6 +1148,13 @@
       "sha256": "f752729dc985d2f2f60b4e1b5f64f9bfa1d51c27f600a3d4474e476c7d97e58f"
     },
     {
+      "name": "libxtst",
+      "version": "1.2.6-r0",
+      "repository": "main",
+      "indexChecksum": "Q1TFmR9wm1/BG4dUu1gwuPZSn9+Es=",
+      "sha256": "6949efee762b0aa35df99920ce33782efdfcc3443470f57ce736d3bbb794c608"
+    },
+    {
       "name": "libzmq",
       "version": "4.3.5-r2",
       "repository": "main",
@@ -1259,6 +1337,13 @@
       "sha256": "5e81e33f9669b1540e3050fa872be72de1e6e8ba15233f56dab5a56e439dbe43"
     },
     {
+      "name": "py3-cairo-pyc",
+      "version": "1.28.0-r1",
+      "repository": "main",
+      "indexChecksum": "Q1FfywmwA75+jmrlGCmnxerT9ga/0=",
+      "sha256": "6edcbe2a8d20cd271ca7b1a2feb1bebcacbeea292dbc790c52fe5ddc0a1aab16"
+    },
+    {
       "name": "py3-gobject3",
       "version": "3.58.1-r0",
       "repository": "main",
@@ -1266,11 +1351,53 @@
       "sha256": "0ee79b66ee41eeb40b4e11e94bf9096c929777c027ba77204a692162566ddc0a"
     },
     {
+      "name": "py3-gobject3-atspi",
+      "version": "2.62.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q14JuvdXZrHIkV3SRY6Koxu8zj5r4=",
+      "sha256": "8e58b17823eb8c4ba7ba3f5bc5b4a7bd52eeedf66a6c8e3e2a5fbf69cbbbe711"
+    },
+    {
+      "name": "py3-gobject3-atspi-pyc",
+      "version": "2.62.2-r0",
+      "repository": "main",
+      "indexChecksum": "Q1ot8jHWgqe1mT1b+rc+quJ7kuLfc=",
+      "sha256": "6890add18eb3dd50c1e68c1d6125481a49947812787cd1eb7bc01dfcdd7328c8"
+    },
+    {
+      "name": "py3-gobject3-pyc",
+      "version": "3.58.1-r0",
+      "repository": "main",
+      "indexChecksum": "Q1y9uxvzDaOcvu3Xq7yu8TAAKyQ50=",
+      "sha256": "8d25e318dd0c00a5d18b2ff019985d2a7434978b2720b582f75ec3b3274bd099"
+    },
+    {
+      "name": "pyc",
+      "version": "3.14.11-r0",
+      "repository": "main",
+      "indexChecksum": "Q1tUN8GfuK456mc62cOKOCotF3pRY=",
+      "sha256": "3db84bc39639ab420a4ca31026f6e8207106592f658a662f1738bb105f0549fc"
+    },
+    {
       "name": "python3",
       "version": "3.14.11-r0",
       "repository": "main",
       "indexChecksum": "Q1qN4hBU6orcdJi8zX+lJJds2TtuU=",
       "sha256": "5066381d13f2ec4a621012a2d83a052d84b20925528335438a11059660073907"
+    },
+    {
+      "name": "python3-pyc",
+      "version": "3.14.11-r0",
+      "repository": "main",
+      "indexChecksum": "Q1RdMQoVioqWV6l6Q5PAUL27t+na8=",
+      "sha256": "962ce56d471d5f3a837f26088fdbfa7970d00d89631d84a542e938564625cb52"
+    },
+    {
+      "name": "python3-pycache-pyc0",
+      "version": "3.14.11-r0",
+      "repository": "main",
+      "indexChecksum": "Q1WuhnVWBciaQuci4U7iX6ZGUsbfo=",
+      "sha256": "c2da9069f4f2ec5afdc17c6a13aa3dd15ce6bd37e49bfc79a976a36da609abdd"
     },
     {
       "name": "rav1e-libs",
@@ -1308,6 +1435,13 @@
       "sha256": "77338193d8602310a5b9ce34cba8c195af92831ef1aaf2edd14fb691d2da8425"
     },
     {
+      "name": "ssl_client",
+      "version": "1.38.0-r13",
+      "repository": "main",
+      "indexChecksum": "Q17/WgGNdMGMtjQ7tJIYDdQ85tt6s=",
+      "sha256": "aa4b0ca60a286aec057f73f7a3d3078bb352ef3892d64c9e7f7236fccd6e7de7"
+    },
+    {
       "name": "tiff",
       "version": "4.7.2-r0",
       "repository": "main",
@@ -1320,6 +1454,27 @@
       "repository": "community",
       "indexChecksum": "Q1ouZ5tXVMb2Abh2F0Uf5XYRwpnVo=",
       "sha256": "06b25e5bcce75bc1dfded2bca77aa70c8a0a4d96f7afba4261ac5a98656e9100"
+    },
+    {
+      "name": "vips-heif",
+      "version": "8.19.0-r0",
+      "repository": "community",
+      "indexChecksum": "Q1B2gg3rsZezAlkZx28tvKq06ktPY=",
+      "sha256": "e7a032933b1618b47163a8c9d934483f7467f76530cb9546c52d7c6b32821f3e"
+    },
+    {
+      "name": "vips-jxl",
+      "version": "8.19.0-r0",
+      "repository": "community",
+      "indexChecksum": "Q1wJOymqLUrfMSOYvj7hVSVbNNLfk=",
+      "sha256": "0d323ea4bbf8278bfa65af1d294984da5a47778605a79fef8f16d280604b46ff"
+    },
+    {
+      "name": "vips-poppler",
+      "version": "8.19.0-r0",
+      "repository": "community",
+      "indexChecksum": "Q1TpCvt39h8xIuVX0Y3yZJn/0oBi4=",
+      "sha256": "5274f935ac808f3476f802104ad0dcdf681721359149b5ff4856d62b1ec183bd"
     },
     {
       "name": "wayland-libs-client",
@@ -1412,5 +1567,6 @@
       "indexChecksum": "Q1gZF9kPm31NbtfYWHPqAg90nL0oo=",
       "sha256": "550368c84713ae0b199e2acdeb2151310b97688f2c8cc89f71ffa8870dc03d30"
     }
-  ]
+  ],
+  "baseSnapshotTag": "apk-assets-76c6d5ec923f90e8768c2ee65053f6f36f1aa2786a9a22fcd1cd900303ea5053"
 }

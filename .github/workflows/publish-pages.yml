@@ -51,7 +51,17 @@ jobs:
             tar -xzf "$RUNNER_TEMP/apk-snapshot/alpine-cache.tar.gz" -C dist
           else
             echo "Creating APK snapshot $SNAPSHOT_TAG from the pinned Alpine inputs"
-            npm run build
+            BASE_SNAPSHOT_TAG="$(node -p "require('./assets.config.json').baseSnapshotTag || ''")"
+            if [ -n "$BASE_SNAPSHOT_TAG" ]; then
+              gh release download "$BASE_SNAPSHOT_TAG" \
+                --repo "$GITHUB_REPOSITORY" \
+                --pattern alpine-cache.tar.gz \
+                --dir "$RUNNER_TEMP/apk-snapshot"
+              tar -xzf "$RUNNER_TEMP/apk-snapshot/alpine-cache.tar.gz" -C dist
+              npm run snapshot:complete
+            else
+              npm run build
+            fi
             npm run snapshot:verify
             tar -czf "$RUNNER_TEMP/apk-snapshot/alpine-cache.tar.gz" -C dist alpine
             gh release create "$SNAPSHOT_TAG" \

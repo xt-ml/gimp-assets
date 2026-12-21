@@ -26,6 +26,10 @@ fetching mutable Alpine indexes and APKs again. Changing the asset lock creates
 a new snapshot; the workflow verifies its package and index checksums before
 publishing it to Pages.
 
+When `baseSnapshotTag` is set, the first build restores the earlier release
+and downloads only missing pinned APKs from Alpine, verifying all checksums.
+Those new APKs must remain available upstream for the first build.
+
 ## Generate an asset config for any package
 
 New locks include matching Alpine `install_if` packages and their dependencies

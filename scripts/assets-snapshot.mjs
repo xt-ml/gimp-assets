@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { createReadStream } from "node:fs";
-import { readFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { dirname, join, resolve, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -118,20 +118,86 @@ export async function verifyAssetsSnapshot(
   };
 }
 
+export async function completeAssetsSnapshot(
+  manifest,
+  outputDir = join(repositoryRoot, "dist"),
+  fetchImpl = globalThis.fetch,
+) {
+  validateSnapshotManifest(manifest);
+  if (
+    typeof manifest.baseUrl !== "string" ||
+    !manifest.baseUrl.startsWith("https://")
+  ) {
+    throw new Error("Snapshot baseUrl must be an HTTPS URL");
+  }
+  for (const [repository, config] of Object.entries(manifest.repositories)) {
+    const indexPath = safeFilePath(
+      outputDir,
+      "alpine",
+      manifest.alpineVersion,
+      repository,
+      manifest.architecture,
+      "APKINDEX.tar.gz",
+    );
+    if ((await sha256File(indexPath)) !== config.indexSha256) {
+      throw new Error(
+        `APKINDEX SHA-256 mismatch in snapshot for ${repository}`,
+      );
+    }
+  }
+  for (const item of manifest.packages) {
+    const filename = `${item.name}-${item.version}.apk`;
+    const path = safeFilePath(
+      outputDir,
+      "alpine",
+      manifest.alpineVersion,
+      item.repository,
+      manifest.architecture,
+      filename,
+    );
+    let actualHash;
+    try {
+      actualHash = await sha256File(path);
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+      const url = `${manifest.baseUrl}/${manifest.alpineVersion}/${item.repository}/${manifest.architecture}/${filename}`;
+      const response = await fetchImpl(url);
+      if (!response.ok) {
+        throw new Error(`Download failed (${response.status}): ${url}`);
+      }
+      const bytes = Buffer.from(await response.arrayBuffer());
+      actualHash = sha256(bytes);
+      if (actualHash !== item.sha256) {
+        throw new Error(`APK SHA-256 mismatch in snapshot for ${filename}`);
+      }
+      await writeFile(path, bytes);
+    }
+    if (actualHash !== item.sha256) {
+      throw new Error(`APK SHA-256 mismatch in snapshot for ${filename}`);
+    }
+  }
+  return verifyAssetsSnapshot(manifest, outputDir);
+}
+
 async function main() {
   const command = process.argv[2];
   if (command === "tag") {
     console.log(await getSnapshotTag());
     return;
   }
-  if (command !== "verify") {
-    throw new Error("Usage: node scripts/assets-snapshot.mjs <tag|verify>");
+  if (command !== "verify" && command !== "complete") {
+    throw new Error(
+      "Usage: node scripts/assets-snapshot.mjs <tag|verify|complete>",
+    );
   }
 
   const manifest = JSON.parse(
     await readFile(join(repositoryRoot, "assets.config.json"), "utf8"),
   );
-  const result = await verifyAssetsSnapshot(manifest);
+  const result =
+    command === "complete"
+      ? await completeAssetsSnapshot(manifest)
+      : await verifyAssetsSnapshot(manifest);
   console.log(
     `Verified ${result.packages} pinned APKs and ${result.repositories.length} repository indexes`,
   );

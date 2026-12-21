@@ -5,6 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 import {
+  completeAssetsSnapshot,
   getSnapshotTag,
   verifyAssetsSnapshot,
 } from "../scripts/assets-snapshot.mjs";
@@ -12,6 +13,68 @@ import {
 function sha256(bytes) {
   return createHash("sha256").update(bytes).digest("hex");
 }
+
+test("extends a verified snapshot with missing pinned APKs", async () => {
+  const root = await mkdtemp(join(tmpdir(), "apk-snapshot-extend-"));
+  const directory = join(root, "alpine/v3.25/main/aarch64");
+  const index = Buffer.from("pinned index");
+  const oldApk = Buffer.from("existing apk");
+  const newApk = Buffer.from("new apk");
+  const manifest = {
+    alpineVersion: "v3.25",
+    architecture: "aarch64",
+    baseUrl: "https://mirror.test/alpine",
+    repositories: { main: { indexSha256: sha256(index) } },
+    packages: [
+      {
+        name: "old",
+        version: "1-r0",
+        repository: "main",
+        sha256: sha256(oldApk),
+      },
+      {
+        name: "new",
+        version: "1-r0",
+        repository: "main",
+        sha256: sha256(newApk),
+      },
+    ],
+  };
+  try {
+    await mkdir(directory, { recursive: true });
+    await writeFile(join(directory, "APKINDEX.tar.gz"), index);
+    await writeFile(join(directory, "old-1-r0.apk"), oldApk);
+    const urls = [];
+    const fetchImpl = async (url) => {
+      urls.push(url);
+      return new Response(newApk);
+    };
+    await completeAssetsSnapshot(manifest, root, fetchImpl);
+    assert.deepEqual(urls, [
+      "https://mirror.test/alpine/v3.25/main/aarch64/new-1-r0.apk",
+    ]);
+    await completeAssetsSnapshot(manifest, root, fetchImpl);
+    assert.equal(urls.length, 1);
+    await rm(join(directory, "new-1-r0.apk"));
+    await assert.rejects(
+      completeAssetsSnapshot(manifest, root, async () => new Response("wrong")),
+      /APK SHA-256 mismatch/,
+    );
+    await completeAssetsSnapshot(manifest, root, fetchImpl);
+    await writeFile(join(directory, "old-1-r0.apk"), "tampered");
+    await assert.rejects(
+      completeAssetsSnapshot(manifest, root, fetchImpl),
+      /APK SHA-256 mismatch/,
+    );
+    await writeFile(join(directory, "APKINDEX.tar.gz"), "tampered");
+    await assert.rejects(
+      completeAssetsSnapshot(manifest, root, fetchImpl),
+      /APKINDEX SHA-256 mismatch/,
+    );
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
 
 test("verifies the APKs and repository indexes in an immutable snapshot", async () => {
   const root = await mkdtemp(join(tmpdir(), "apk-snapshot-"));
